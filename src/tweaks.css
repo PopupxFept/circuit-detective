@@ -1,0 +1,253 @@
+.trial {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 0;
+  color: var(--focus);
+  border-bottom: 1px solid var(--line);
+  font-size: 14px;
+}
+.trial button {
+  flex-shrink: 0;
+}
+.modal hr {
+  margin: 22px 0;
+  border: none;
+  border-top: 1px solid var(--line);
+}
+.solo .readout {
+  justify-content: center;
+  column-gap: 20px;
+}
+.solo .readout b {
+  overflow-wrap: anywhere;
+}
+.adjust {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  clear: both;
+  padding-top: 6px;
+}
+.adjust button {
+  flex: none;
+  min-width: 40px;
+  min-height: 42px;
+  border-radius: 8px;
+  background: #1d2531;
+  border: 1px solid var(--line);
+}
+.adjust button:hover:enabled {
+  border-color: var(--focus);
+}
+.adjust input[type='range'] {
+  width: auto;
+  min-width: 0;
+  flex: 1;
+  height: 44px;
+}
+.panel h2:focus {
+  outline: none;
+}
+@media (max-width: 860px) {
+  .bench.large .pair {
+    flex-direction: column;
+    gap: 42px;
+  }
+  .bench.large .amber {
+    border: none;
+  }
+  .bench.large .schema {
+    height: 245px;
+    max-width: 280px;
+  }
+  .bench.large .device {
+    height: 145px;
+    width: 70%;
+  }
+  .bench.large .track {
+    bottom: 72px;
+  }
+  .bench.large .readout {
+    flex-direction: row;
+    padding: 13px;
+  }
+}
+.range {
+  border: 1px solid var(--line);
+  background: #0b1017;
+  padding: 12px 16px;
+  margin: 12px 0;
+  border-radius: 10px;
+}
+.range small {
+  color: #b6c3d2;
+}
+.range .branch span {
+  width: 44%;
+  font-size: 12px;
+}
+.range .branch > div {
+  position: relative;
+  height: 18px;
+  border-radius: 3px;
+}
+.range .branch i {
+  position: absolute;
+  background: #375970;
+  border: 1px solid #70c5ec;
+  height: 100%;
+  border-radius: 2px;
+}
+.range .branch b {
+  position: absolute;
+  top: 25%;
+  transform: translateX(-50%);
+  height: 9px;
+  width: 9px;
+  border-radius: 50%;
+  background: var(--focus);
+}
+.switches button:hover {
+  border-color: var(--focus);
+}
+.graphSelect {
+  max-width: 380px;
+  margin: 0 auto 12px;
+  padding: 0 14px;
+}
+.running .track div:before {
+  content: '↓';
+  position: absolute;
+  top: 50%;
+  left: -12px;
+  transform: translateY(-50%);
+  background: #0d151d;
+  color: var(--tone);
+  font: 18px var(--mono);
+  width: 21px;
+  border-radius: 4px;
+}
+.running .track div + div:before {
+  content: '↑';
+}
+.still .track div:after {
+  display: none;
+}
+.paths.Single {
+  background: linear-gradient(var(--tone), var(--tone)) center/100% 2px no-repeat;
+}
+.opened .paths {
+  animation: reveal 0.38s ease-out;
+}
+@keyframes reveal {
+  from {
+    opacity: 0;
+    transform: scale(0.88);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .track div:after {
+    display: none;
+  }
+}
+.jump {
+  display: none;
+}
+button.primary:focus-visible {
+  outline-color: white;
+}
+@media (max-width: 860px) {
+  .layout {
+    position: relative;
+  }
+  .jump {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    position: sticky;
+    bottom: 8px;
+    margin: 12px auto 0;
+    width: max-content;
+    max-width: 100%;
+    background: #11161ef7;
+    border: 1px solid #354153;
+    border-radius: 12px;
+    z-index: 3;
+    box-shadow: 0 5px 16px #0007;
+  }
+  .jump button {
+    padding: 8px 13px;
+    min-height: 44px;
+    font-size: 14px;
+  }
+  .jump button:hover {
+    color: var(--focus);
+  }
+  .bench,
+  .panel,
+  .records,
+  .plot {
+    scroll-margin: 10px;
+  }
+  html {
+    scroll-padding-bottom: 70px;
+  }
+  .case0 .choices {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 560px) {
+  .case0 .panel {
+    padding: 16px;
+  }
+  .case0 h2 {
+    font-size: 21px;
+  }
+  .case0 .choice {
+    font-size: 13px;
+  }
+  .case0 .hint {
+    margin-top: 10px;
+  }
+  .case0 .schema {
+    margin: 12px auto;
+  }
+  .case0 .primary {
+    min-height: 48px;
+  }
+  .progress {
+    gap: 2px;
+  }
+  .progress i {
+    width: 10px;
+  }
+  .solo .device:after,
+  .solo .device:before {
+    height: 12px;
+    width: 12px;
+  }
+  .icon,
+  .toolbar .icon {
+    min-width: 38px;
+    min-height: 42px;
+  }
+}
+@media (max-width: 370px) {
+  .case0 .choices {
+    grid-template-columns: 1fr;
+  }
+  .files {
+    padding: 4px 7px;
+  }
+  .progress i {
+    width: 7px;
+  }
+  .toolbar {
+    gap: 4px;
+  }
+  .toolbar strong {
+    font-size: 14px;
+  }
+}
