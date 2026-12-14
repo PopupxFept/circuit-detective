@@ -1,12 +1,14 @@
 # CIRCUIT DETECTIVE — Beyond the Voltage
 
+**[Play Circuit Detective](https://popupxfept.github.io/circuit-detective/)** · [Download the offline game](https://popupxfept.github.io/circuit-detective/Circuit-Detective.html) · [Release checks](https://github.com/PopupxFept/circuit-detective/actions/runs/49221917061)
+
 **Same voltage. Different reality.**
 
 *Can you discover what is inside a circuit without seeing it?*
 
 Turn two voltage readings into an investigation. Test a prediction, rule out circuits with measurements, and find the point where even a perfect meter cannot tell two designs apart.
 
-**Reference build RC1 · 14 December 2026** — Seven cases and a free lab. This AI-developed prototype is for students to test and rebuild. It has not been published or submitted.
+**Reference build RC1 · 14 December 2026** — Seven cases and a free lab. This AI-developed prototype is for students to test and rebuild. This public playtest has not been submitted to the competition.
 
 **[เริ่มที่คู่มือทีม 3 คน](TEAM_HANDOFF.md)** · [ผลตรวจ RC1](VALIDATION.md) · [งานที่นักเรียนทำจริง](HUMAN_CONTRIBUTIONS.md)
 

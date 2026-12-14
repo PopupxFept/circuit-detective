@@ -1,5 +1,7 @@
 # Circuit Detective • จากต้นแบบสู่ผลงานของทีม
 
+**อัปเดต 14 ธ.ค. 2026** มี [คลัง GitHub ของต้นแบบ](https://github.com/PopupxFept/circuit-detective) แล้ว หากทำงานร่วมกันในคลังนี้ให้ใช้ `git clone https://github.com/PopupxFept/circuit-detective.git` แทนการเริ่มจาก bundle ข้ามขั้นตอนสร้างคลังใหม่และเปิด Pages ในข้อ 4 เมื่อทีมพร้อมอัปเดตเว็บให้รัน workflow จาก main อีกครั้ง
+
 14 ธ.ค. 2026 · RC1 สำหรับพัฒนาและทดลองในทีม ยังไม่ใช่ผลงานที่ส่งได้
 
 เปิด Circuit-Detective-RC1.html เพื่อเล่นทันที ถ้าใช้โฟลเดอร์โค้ดเดิมให้เริ่มด้วย npm ci แล้ว npm run dev ดูรายละเอียดใน RELEASE.md หากย้ายเครื่องให้แตกชุด Team Kit ก่อน แล้วเก็บประวัติการทำงานด้วยคำสั่งนี้ในโฟลเดอร์ที่แตกไฟล์
@@ -73,4 +75,4 @@ npm.cmd run test:e2e
 
 **Description** — Two sealed circuits have the same voltage, yet one draws ten times the current. Predict what is inside, spend a limited measurement budget, and discover when even a perfect meter cannot tell different circuits apart.
 
-แนบ Play link, Source link และ Thumbnail จากรุ่นจริงเท่านั้น ไฟล์ HTML บนเครื่องและภาพในชุดนี้มีไว้ทบทวนต้นแบบ ยังไม่มี URL สาธารณะหรือใบยืนยันการส่ง
+แนบ Play link, Source link และ Thumbnail จากรุ่นจริงเท่านั้น ไฟล์ HTML บนเครื่องและภาพในชุดนี้มีไว้ทบทวนต้นแบบ ดู [เว็บทดสอบสาธารณะ](https://popupxfept.github.io/circuit-detective/) และ [ซอร์ส RC1](https://github.com/PopupxFept/circuit-detective) ได้แล้ว ยังไม่มีใบยืนยันการส่ง
